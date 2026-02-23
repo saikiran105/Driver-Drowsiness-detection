@@ -1,2 +1,0 @@
-python DrowsinessDetector.py
-pause
